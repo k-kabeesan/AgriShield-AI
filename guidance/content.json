@@ -1,0 +1,59 @@
+{
+  "review_status": "draft",
+  "conditions": {
+    "rice.healthy": {
+      "source": "https://doa.gov.lk/rrdi_ricediseases/",
+      "en": {"title": "No supported disease identified", "symptoms": "The photographed leaf did not match the supported rice disease patterns.", "next": "Keep observing the plant and nearby leaves. Ask an agricultural officer if symptoms develop."},
+      "si": {"title": "සහාය දක්වන රෝගයක් හඳුනා නොගන්නා ලදී", "symptoms": "ඡායාරූපයේ පත්‍රය සහාය දක්වන වී රෝග රටාවකට නොගැළපුණි.", "next": "ශාකය සහ අවට පත්‍ර නිරීක්ෂණය කරන්න. ලක්ෂණ මතු වුවහොත් කෘෂිකාර්මික නිලධාරියෙකුගෙන් විමසන්න."},
+      "ta": {"title": "ஆதரிக்கப்படும் நோய் கண்டறியப்படவில்லை", "symptoms": "படத்தில் உள்ள இலை ஆதரிக்கப்படும் நெல் நோய் அறிகுறிகளுடன் பொருந்தவில்லை.", "next": "செடியையும் அருகிலுள்ள இலைகளையும் கவனிக்கவும். அறிகுறிகள் தோன்றினால் வேளாண் அலுவலரை அணுகவும்."}
+    },
+    "rice.bacterial_leaf_blight": {
+      "source": "https://doa.gov.lk/rrdi_commonricediseases/",
+      "en": {"title": "Possible bacterial leaf blight", "symptoms": "Look for yellowing or drying that spreads from leaf tips or edges.", "next": "Check several plants and show the affected leaves to an agricultural officer before choosing a management action."},
+      "si": {"title": "බැක්ටීරියා පත්‍ර අංගමාරය විය හැක", "symptoms": "පත්‍ර අග හෝ දාරවලින් පැතිරෙන කහ පැහැය හෝ වියළීම සොයා බලන්න.", "next": "ශාක කිහිපයක් පරීක්ෂා කර කළමනාකරණ පියවරකට පෙර බලපෑ පත්‍ර කෘෂිකාර්මික නිලධාරියෙකුට පෙන්වන්න."},
+      "ta": {"title": "பாக்டீரியா இலைக் கருகல் இருக்கலாம்", "symptoms": "இலை நுனி அல்லது ஓரத்தில் தொடங்கி பரவும் மஞ்சள் நிறம் அல்லது உலர்வைக் கவனிக்கவும்.", "next": "பல செடிகளைச் சரிபார்த்து, நடவடிக்கை எடுப்பதற்கு முன் பாதிக்கப்பட்ட இலைகளை வேளாண் அலுவலரிடம் காட்டவும்."}
+    },
+    "rice.brown_spot": {
+      "source": "https://doa.gov.lk/rrdi_commonricediseases/",
+      "en": {"title": "Possible brown spot", "symptoms": "Look for small brown lesions or spots on rice leaves.", "next": "Compare symptoms on nearby plants and seek local agricultural advice before treatment."},
+      "si": {"title": "දුඹුරු ලප රෝගය විය හැක", "symptoms": "වී පත්‍රවල කුඩා දුඹුරු ලප සොයා බලන්න.", "next": "අවට ශාකවල ලක්ෂණ සසඳා ප්‍රතිකාරයට පෙර ප්‍රාදේශීය කෘෂිකාර්මික උපදෙස් ලබා ගන්න."},
+      "ta": {"title": "பழுப்பு புள்ளி நோய் இருக்கலாம்", "symptoms": "நெல் இலைகளில் சிறிய பழுப்பு நிறப் புள்ளிகளைக் கவனிக்கவும்.", "next": "அருகிலுள்ள செடிகளின் அறிகுறிகளை ஒப்பிட்டு சிகிச்சைக்கு முன் உள்ளூர் வேளாண் ஆலோசனையைப் பெறவும்."}
+    },
+    "tomato.healthy": {
+      "source": "https://doa.gov.lk/hordi-crop-tomato/",
+      "en": {"title": "No supported disease identified", "symptoms": "The photographed leaf did not match the supported tomato disease patterns.", "next": "Keep observing the plant. Ask an agricultural officer if spots, wilting, or other symptoms appear."},
+      "si": {"title": "සහාය දක්වන රෝගයක් හඳුනා නොගන්නා ලදී", "symptoms": "ඡායාරූපයේ පත්‍රය සහාය දක්වන තක්කාලි රෝග රටාවකට නොගැළපුණි.", "next": "ශාකය නිරීක්ෂණය කරන්න. ලප හෝ මැලවීම පෙනේ නම් කෘෂිකාර්මික නිලධාරියෙකුගෙන් විමසන්න."},
+      "ta": {"title": "ஆதரிக்கப்படும் நோய் கண்டறியப்படவில்லை", "symptoms": "படத்தில் உள்ள இலை ஆதரிக்கப்படும் தக்காளி நோய் அறிகுறிகளுடன் பொருந்தவில்லை.", "next": "செடியைக் கவனிக்கவும். புள்ளிகள் அல்லது வாடல் தோன்றினால் வேளாண் அலுவலரை அணுகவும்."}
+    },
+    "tomato.early_blight": {
+      "source": "https://doa.gov.lk/hordi-crop-tomato/",
+      "en": {"title": "Possible early blight", "symptoms": "Look for dark leaf spots, sometimes with ring-like patterns, especially on older leaves.", "next": "Check other leaves and seek local agricultural advice before any treatment."},
+      "si": {"title": "මුල් අංගමාරය විය හැක", "symptoms": "විශේෂයෙන් පැරණි පත්‍රවල වළලු වැනි රටා සහිත අඳුරු ලප සොයා බලන්න.", "next": "අනෙකුත් පත්‍ර පරීක්ෂා කර ප්‍රතිකාරයට පෙර ප්‍රාදේශීය කෘෂිකාර්මික උපදෙස් ලබා ගන්න."},
+      "ta": {"title": "ஆரம்பக் கருகல் நோய் இருக்கலாம்", "symptoms": "குறிப்பாக பழைய இலைகளில் வளைய வடிவத்துடன் கூடிய கருமையான புள்ளிகளைக் கவனிக்கவும்.", "next": "மற்ற இலைகளையும் சரிபார்த்து சிகிச்சைக்கு முன் உள்ளூர் வேளாண் ஆலோசனையைப் பெறவும்."}
+    },
+    "tomato.late_blight": {
+      "source": "https://doa.gov.lk/hordi-crop-tomato/",
+      "en": {"title": "Possible late blight", "symptoms": "Look for irregular dark patches and fast-spreading leaf damage.", "next": "Seek prompt advice from an agricultural officer; a photo alone cannot confirm late blight."},
+      "si": {"title": "පසු අංගමාරය විය හැක", "symptoms": "අක්‍රමවත් අඳුරු පැල්ලම් සහ ඉක්මනින් පැතිරෙන පත්‍ර හානි සොයා බලන්න.", "next": "ඉක්මනින් කෘෂිකාර්මික නිලධාරියෙකුගෙන් උපදෙස් ලබා ගන්න. ඡායාරූපයක් පමණක් ප්‍රමාණවත් නොවේ."},
+      "ta": {"title": "பிந்தைய கருகல் நோய் இருக்கலாம்", "symptoms": "ஒழுங்கற்ற கருமையான திட்டுகளையும் விரைவாகப் பரவும் இலைச் சேதத்தையும் கவனிக்கவும்.", "next": "வேளாண் அலுவலரிடம் விரைவாக ஆலோசனை பெறவும். ஒரு படத்தால் மட்டும் உறுதிப்படுத்த முடியாது."}
+    },
+    "chilli.healthy": {
+      "source": "https://doa.gov.lk/hordi-crop-capsicum/",
+      "en": {"title": "No supported disease identified", "symptoms": "The photographed leaf did not match the supported chilli disease patterns.", "next": "Keep observing the plant and ask an agricultural officer if symptoms appear."},
+      "si": {"title": "සහාය දක්වන රෝගයක් හඳුනා නොගන්නා ලදී", "symptoms": "ඡායාරූපයේ පත්‍රය සහාය දක්වන මිරිස් රෝග රටාවකට නොගැළපුණි.", "next": "ශාකය නිරීක්ෂණය කර ලක්ෂණ පෙනේ නම් කෘෂිකාර්මික නිලධාරියෙකුගෙන් විමසන්න."},
+      "ta": {"title": "ஆதரிக்கப்படும் நோய் கண்டறியப்படவில்லை", "symptoms": "படத்தில் உள்ள இலை ஆதரிக்கப்படும் மிளகாய் நோய் அறிகுறிகளுடன் பொருந்தவில்லை.", "next": "செடியைக் கவனிக்கவும். அறிகுறிகள் தோன்றினால் வேளாண் அலுவலரை அணுகவும்."}
+    },
+    "chilli.cercospora_leaf_spot": {
+      "source": "https://doa.gov.lk/hordi-crop-capsicum/",
+      "en": {"title": "Possible Cercospora leaf spot", "symptoms": "Look for round spots on the leaves, often with darker edges.", "next": "Check several plants and ask an agricultural officer to confirm the cause before treatment."},
+      "si": {"title": "සර්කොස්පෝරා පත්‍ර ලප විය හැක", "symptoms": "බොහෝ විට අඳුරු දාර ඇති වටකුරු පත්‍ර ලප සොයා බලන්න.", "next": "ශාක කිහිපයක් පරීක්ෂා කර ප්‍රතිකාරයට පෙර හේතුව තහවුරු කිරීමට කෘෂිකාර්මික නිලධාරියෙකුගෙන් විමසන්න."},
+      "ta": {"title": "செர்கோஸ்போரா இலைப் புள்ளி இருக்கலாம்", "symptoms": "கருமையான ஓரங்களுடன் கூடிய வட்டப் புள்ளிகளை இலைகளில் கவனிக்கவும்.", "next": "பல செடிகளைச் சரிபார்த்து சிகிச்சைக்கு முன் காரணத்தை உறுதிப்படுத்த வேளாண் அலுவலரை அணுகவும்."}
+    },
+    "chilli.leaf_curl_symptoms": {
+      "source": "https://doa.gov.lk/hordi-crop-capsicum/",
+      "en": {"title": "Leaf curl symptoms", "symptoms": "Look for curling or distorted young leaves. Several causes can look similar.", "next": "Ask an agricultural officer to examine the whole plant and field before deciding on management."},
+      "si": {"title": "පත්‍ර හැකිළීමේ ලක්ෂණ", "symptoms": "තරුණ පත්‍ර හැකිළීම හෝ විකෘති වීම සොයා බලන්න. හේතු කිහිපයක් සමානව පෙනිය හැකිය.", "next": "කළමනාකරණය තීරණය කිරීමට පෙර සම්පූර්ණ ශාකය සහ ක්ෂේත්‍රය පරීක්ෂා කරවා ගන්න."},
+      "ta": {"title": "இலைச் சுருட்டல் அறிகுறிகள்", "symptoms": "இளம் இலைகள் சுருள்வதையோ வடிவம் மாறுவதையோ கவனிக்கவும். பல காரணங்கள் ஒரேபோல் தோன்றலாம்.", "next": "நடவடிக்கை முடிவுக்கு முன் முழுச் செடியையும் வயலையும் வேளாண் அலுவலரிடம் ஆய்வு செய்யச் சொல்லவும்."}
+    }
+  }
+}

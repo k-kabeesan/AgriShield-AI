@@ -1,0 +1,17 @@
+.venv/
+.toolchain/
+artifacts/
+output/
+tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+*.onnx
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/**/build/
+api/models/*
+!api/models/.gitkeep
+*.apk
