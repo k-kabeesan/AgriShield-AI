@@ -34,6 +34,13 @@ object ScanPdfReport {
         return "AgriShield-${record.crop}-$date.pdf"
     }
 
+    fun writeToCacheForShare(context: Context, record: ScanRecord): File {
+        val dir = File(context.cacheDir, "shared-reports").apply { mkdirs() }
+        val file = File(dir, fileName(record))
+        write(context, record, Uri.fromFile(file))
+        return file
+    }
+
     fun write(context: Context, record: ScanRecord, destination: Uri) {
         val pdf = PdfDocument()
         try {
@@ -83,29 +90,21 @@ object ScanPdfReport {
             val result = runCatching { JSONObject(record.resultJson) }.getOrNull()
             val conditionCode = result?.optString("condition")?.takeIf { it.isNotBlank() && it != "null" }
             val supported = record.status == "supported" && conditionCode != null
-            val guidance = if (supported) runCatching {
-                val content = context.assets.open("content.json").bufferedReader().use { JSONObject(it.readText()) }
-                val condition = content.getJSONObject("conditions").getJSONObject("${record.crop}.$conditionCode")
-                val language = locale.language.takeIf { it == "si" || it == "ta" } ?: "en"
-                val translated = condition.getJSONObject(language)
-                Triple(
-                    translated.getString("title"),
-                    translated.getString("symptoms"),
-                    translated.getString("next"),
-                )
-            }.getOrNull() else null
+            val guidance = if (supported) {
+                GuidanceRepository.getGuidance(context, record.crop, conditionCode, locale.language)
+            } else null
 
             if (guidance != null) {
                 layout.gap(8f)
-                layout.paragraph("${context.getString(R.string.possible_condition)}: ${guidance.first}", 12f, true)
+                layout.paragraph("${context.getString(R.string.possible_condition)}: ${guidance.title}", 12f, true)
                 result?.optDouble("confidence")?.takeIf { !it.isNaN() }?.let {
                     layout.paragraph(context.getString(R.string.confidence_label, (it * 100).roundToInt()), 10f)
                 }
                 layout.gap(8f)
                 layout.paragraph(context.getString(R.string.symptoms_heading), 11f, true)
-                layout.paragraph(guidance.second, 10f)
+                layout.paragraph(guidance.symptoms, 10f)
                 layout.paragraph(context.getString(R.string.next_step_heading), 11f, true)
-                layout.paragraph(guidance.third, 10f)
+                layout.paragraph(guidance.next, 10f)
                 layout.gap(6f)
                 layout.paragraph(context.getString(R.string.draft_notice), 9f)
             } else {

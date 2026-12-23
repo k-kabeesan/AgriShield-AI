@@ -15,7 +15,9 @@ android {
         versionCode = 1
         versionName = "0.1.0"
         val serviceUrl = providers.environmentVariable("AGRISHIELD_API_BASE_URL").orElse("").get()
+        val apiKey = providers.environmentVariable("AGRISHIELD_API_KEY").orElse("").get()
         buildConfigField("String", "API_BASE_URL", "\"$serviceUrl\"")
+        buildConfigField("String", "API_KEY", "\"$apiKey\"")
     }
 
     buildFeatures { compose = true; buildConfig = true }

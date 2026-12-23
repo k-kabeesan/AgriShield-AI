@@ -64,3 +64,37 @@ def test_invalid_photo_rejected_with_model_available(monkeypatch):
 def test_model_directory_does_not_require_placeholder_predictions(tmp_path: Path):
     registry = ModelRegistry(tmp_path)
     assert not registry.ready("rice")
+
+
+def test_security_headers_present():
+    response = client.get("/healthz")
+    assert response.headers.get("x-content-type-options") == "nosniff"
+    assert response.headers.get("cache-control") == "no-store"
+    assert response.headers.get("x-frame-options") == "DENY"
+
+
+def test_api_key_enforced_when_configured(monkeypatch):
+    monkeypatch.setenv("AGRISHIELD_API_KEY", "secret-key-123")
+    main._rate_buckets.clear()
+    unauthorized = client.post("/v1/diagnose", data={"crop": "rice"}, files={"image": ("leaf.jpg", photo(), "image/jpeg")})
+    assert unauthorized.status_code == 401
+    assert unauthorized.json()["detail"]["code"] == "unauthorized"
+
+    authorized = client.post(
+        "/v1/diagnose",
+        headers={"X-API-Key": "secret-key-123"},
+        data={"crop": "rice"},
+        files={"image": ("leaf.jpg", photo(), "image/jpeg")},
+    )
+    assert authorized.status_code == 503
+
+
+def test_rate_limiting_enforced(monkeypatch):
+    monkeypatch.setenv("AGRISHIELD_RATE_LIMIT_PER_MIN", "2")
+    main._rate_buckets.clear()
+    for _ in range(2):
+        resp = client.post("/v1/diagnose", data={"crop": "rice"}, files={"image": ("leaf.jpg", photo(), "image/jpeg")})
+        assert resp.status_code == 503
+    limited = client.post("/v1/diagnose", data={"crop": "rice"}, files={"image": ("leaf.jpg", photo(), "image/jpeg")})
+    assert limited.status_code == 429
+    assert limited.json()["detail"]["code"] == "rate_limited"

@@ -64,4 +64,17 @@
     <string name="photo_alt">தேர்ந்தெடுத்த இலைப் படம்</string>
     <string name="camera_preview">கேமரா காட்சி</string>
     <string name="capture">இலையைப் படம் எடு</string>
+    <string name="guide">பயிர் வழிகாட்டி</string>
+    <string name="guide_intro">ஆதரிக்கப்படும் இலை நிலைகளுக்கான ஆஃப்லைன் குறிப்பு. எப்போதும் வேளாண் அலுவலரிடம் உறுதிப்படுத்தவும்.</string>
+    <string name="share_pdf">PDF அறிக்கையைப் பகிர்</string>
+    <string name="retry_analysis">மீண்டும் பகுப்பாய்வு செய்</string>
+    <string name="filter_all">அனைத்தும்</string>
+    <string name="flash_on">ஃப்ளாஷ் இயக்கம்</string>
+    <string name="flash_off">ஃப்ளாஷ் நிறுத்தம்</string>
+    <string name="camera_tip">சட்டத்திற்குள் ஒரு இலையை வைக்கவும். குவியப்படுத்த திரையைத் தட்டவும்.</string>
+    <string name="quality_good">படத்தின் வெளிச்சமும் தெளிவும் நன்றாக உள்ளன</string>
+    <string name="quality_dark">படம் இருட்டாக உள்ளது — பகல் வெளிச்சத்தில் எடுக்கவும்</string>
+    <string name="quality_blurry">படம் மங்கலாக இருக்கலாம் — அசையாமல் பிடித்து மீண்டும் எடுக்கவும்</string>
+    <string name="no_matching_history">இந்தப் பயிருக்கு இன்னும் பதிவுகள் இல்லை.</string>
+    <string name="rate_limited_error">குறுகிய நேரத்தில் அதிக கோரிக்கைகள். சற்றுப் பொறுத்து மீண்டும் முயலவும்.</string>
 </resources>

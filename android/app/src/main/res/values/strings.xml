@@ -64,4 +64,17 @@
     <string name="photo_alt">Selected leaf photo</string>
     <string name="camera_preview">Camera preview</string>
     <string name="capture">Capture leaf</string>
+    <string name="guide">Crop guide</string>
+    <string name="guide_intro">Offline reference for supported leaf conditions. Always verify with an agricultural officer.</string>
+    <string name="share_pdf">Share PDF report</string>
+    <string name="retry_analysis">Retry analysis</string>
+    <string name="filter_all">All</string>
+    <string name="flash_on">Flash on</string>
+    <string name="flash_off">Flash off</string>
+    <string name="camera_tip">Place one leaf inside the frame. Tap screen to focus.</string>
+    <string name="quality_good">Photo lighting &amp; sharpness look good</string>
+    <string name="quality_dark">Photo looks dark — try brighter daylight</string>
+    <string name="quality_blurry">Photo may be blurry — hold steady or retake</string>
+    <string name="no_matching_history">No checks for this crop yet.</string>
+    <string name="rate_limited_error">Too many checks in a short time. Please wait a moment and try again.</string>
 </resources>

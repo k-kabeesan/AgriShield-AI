@@ -64,4 +64,17 @@
     <string name="photo_alt">තෝරාගත් පත්‍ර ඡායාරූපය</string>
     <string name="camera_preview">කැමරා දසුන</string>
     <string name="capture">පත්‍රය ඡායාරූප ගන්න</string>
+    <string name="guide">බෝග මාර්ගෝපදේශය</string>
+    <string name="guide_intro">සහාය දක්වන පත්‍ර තත්ත්වයන් සඳහා නොබැඳි යොමුව. සැමවිටම කෘෂිකාර්මික නිලධාරියෙකුගෙන් තහවුරු කර ගන්න.</string>
+    <string name="share_pdf">PDF වාර්තාව බෙදා ගන්න</string>
+    <string name="retry_analysis">නැවත විශ්ලේෂණය කරන්න</string>
+    <string name="filter_all">සියල්ල</string>
+    <string name="flash_on">ෆ්ලෑෂ් සක්‍රීයයි</string>
+    <string name="flash_off">ෆ්ලෑෂ් අක්‍රීයයි</string>
+    <string name="camera_tip">රාමුව තුළ එක් පත්‍රයක් තබන්න. නාභිගත කිරීමට තිරය තට්ටු කරන්න.</string>
+    <string name="quality_good">ඡායාරූපයේ ආලෝකය සහ පැහැදිලි බව හොඳයි</string>
+    <string name="quality_dark">ඡායාරූපය අඳුරුයි — දිවා ආලෝකයේදී උත්සාහ කරන්න</string>
+    <string name="quality_blurry">ඡායාරූපය බොඳ වී ඇත — ස්ථාවරව අල්ලා නැවත ගන්න</string>
+    <string name="no_matching_history">මෙම බෝගය සඳහා තවම පරීක්ෂණ නොමැත.</string>
+    <string name="rate_limited_error">කෙටි කාලයක් තුළ ඉල්ලීම් වැඩියි. මොහොතක් රැඳී නැවත උත්සාහ කරන්න.</string>
 </resources>

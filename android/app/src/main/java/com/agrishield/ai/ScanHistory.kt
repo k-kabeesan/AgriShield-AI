@@ -2,7 +2,6 @@ package com.agrishield.ai
 
 import android.content.Context
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.net.Uri
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -68,16 +67,7 @@ object ScanHistory {
     }
 
     private fun savePreview(context: Context, uri: Uri, destination: File) {
-        val resolver = context.contentResolver
-        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-        val boundsStream = resolver.openInputStream(uri) ?: error("Cannot open photo")
-        boundsStream.use { BitmapFactory.decodeStream(it, null, bounds) }
-        require(bounds.outWidth > 0 && bounds.outHeight > 0) { "Invalid photo" }
-        var sample = 1
-        while (maxOf(bounds.outWidth, bounds.outHeight) / sample > 900) sample *= 2
-        val bitmap = resolver.openInputStream(uri)?.use {
-            BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = sample })
-        } ?: error("Cannot decode photo")
+        val bitmap = ImageUtils.decodeOrientedBitmap(context, uri, maxDimension = 900, minDimension = 1)
         try {
             val scale = minOf(1f, 640f / maxOf(bitmap.width, bitmap.height))
             val preview = if (scale < 1f) {
